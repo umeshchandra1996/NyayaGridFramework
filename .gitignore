@@ -116,6 +116,7 @@ mlruns.sqlite
 # The persistent directory where your vector store data lives.
 persist_directory/
 chroma.sqlite3
+chorma_db/
 
 
 
