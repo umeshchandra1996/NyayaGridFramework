@@ -18,7 +18,6 @@ NyayaGridFramework is designed to streamline legal research by leveraging Retrie
 ### Prerequisites
 
 -   Python 3.8+
--   [Poetry](https://python-poetry.org/) for dependency management
 -   A modern web browser
 
 ### Installation
@@ -30,10 +29,10 @@ NyayaGridFramework is designed to streamline legal research by leveraging Retrie
     cd NyayaGridFramework
     ```
 
-2.  Install dependencies using Poetry:
+2.  Install dependencies using pi:
 
     ```bash
-    poetry install
+    pip install -r requirements.txt
     ```
 
 3.  Set up the environment variables:
