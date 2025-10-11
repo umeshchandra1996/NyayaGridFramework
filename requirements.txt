@@ -1,0 +1,23 @@
+pandas
+langchain
+langchain-openai
+langchain-groq
+openai
+python-dotenv
+tiktoken
+mlflow
+chromadb
+streamlit
+sentence-transformers
+# faiss-cpu
+tqdm
+langchain_community
+langchain_chroma
+langgraph
+rank-bm25
+# ragatouille
+duckduckgo-search
+pypdf
+langchain-huggingface
+ddgs
+
